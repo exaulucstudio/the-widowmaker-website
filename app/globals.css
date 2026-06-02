@@ -1,0 +1,134 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* The Widowmaker — cinematic dark theme (always dark) */
+  --background: oklch(0.07 0 0);
+  --foreground: oklch(0.93 0 0);
+  --card: oklch(0.10 0 0);
+  --card-foreground: oklch(0.93 0 0);
+  --popover: oklch(0.10 0 0);
+  --popover-foreground: oklch(0.93 0 0);
+  /* Red accent — GD808 / danger / tension */
+  --primary: oklch(0.55 0.22 25);
+  --primary-foreground: oklch(0.97 0 0);
+  /* Graphite secondary */
+  --secondary: oklch(0.16 0 0);
+  --secondary-foreground: oklch(0.80 0 0);
+  --muted: oklch(0.14 0 0);
+  --muted-foreground: oklch(0.50 0 0);
+  /* Green HUD accent — telemetry / tech */
+  --accent: oklch(0.60 0.15 145);
+  --accent-foreground: oklch(0.07 0 0);
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(0.97 0 0);
+  --border: oklch(0.20 0 0);
+  --input: oklch(0.16 0 0);
+  --ring: oklch(0.55 0.22 25);
+  --radius: 0.25rem;
+
+  /* Custom tokens */
+  --wdm-red: oklch(0.55 0.22 25);
+  --wdm-red-bright: oklch(0.62 0.25 25);
+  --wdm-green: oklch(0.60 0.15 145);
+  --wdm-graphite: oklch(0.16 0 0);
+  --wdm-charcoal: oklch(0.12 0 0);
+  --wdm-divider: oklch(0.22 0 0);
+}
+
+@theme inline {
+  --font-sans: var(--font-barlow), 'Barlow', sans-serif;
+  --font-serif: var(--font-playfair), 'Playfair Display', serif;
+  --font-mono: 'Geist Mono', monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-wdm-red: var(--wdm-red);
+  --color-wdm-red-bright: var(--wdm-red-bright);
+  --color-wdm-green: var(--wdm-green);
+  --color-wdm-graphite: var(--wdm-graphite);
+  --color-wdm-charcoal: var(--wdm-charcoal);
+  --color-wdm-divider: var(--wdm-divider);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 8px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+/* Scanline texture overlay — subtle cinematic effect */
+@layer utilities {
+  .scanlines {
+    background-image: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.06) 2px,
+      rgba(0,0,0,0.06) 4px
+    );
+  }
+
+  .text-red {
+    color: var(--wdm-red);
+  }
+
+  .text-hud {
+    color: var(--wdm-green);
+  }
+
+  .border-red {
+    border-color: var(--wdm-red);
+  }
+
+  .border-hud {
+    border-color: var(--wdm-green);
+  }
+
+  .bg-red {
+    background-color: var(--wdm-red);
+  }
+
+  .glow-red {
+    box-shadow: 0 0 20px oklch(0.55 0.22 25 / 0.3);
+  }
+
+  .glow-hud {
+    box-shadow: 0 0 12px oklch(0.60 0.15 145 / 0.4);
+  }
+
+  .section-divider {
+    border-top: 1px solid var(--wdm-divider);
+  }
+}
