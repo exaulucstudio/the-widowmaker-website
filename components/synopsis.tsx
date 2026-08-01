@@ -45,7 +45,7 @@ export function Synopsis() {
                 </span>
               </p>
               <p>
-                SHURA is not a safety system. It is an evaluation system. It maps every driver who sits
+                SHURA evaluates. It does not protect. It maps every driver who sits
                 in the VX-T: their reaction time, their micro-corrections, their instincts under
                 maximum load. And when a driver reaches 100% compatibility with the AI&apos;s ideal
                 profile, something is triggered.
