@@ -208,27 +208,27 @@ export const TIMELINE = [
     done: true,
   },
   {
-    date: 'May 2026 - December 2026',
-    label: 'Production',
+    date: 'May 2026 - February 2027',
+    label: 'Production (Part 1)',
     detail:
-      'Motion capture, animation, scene assembly, environment integration, performance work, and film construction.',
+      'Set design, 3D animatic/previs (~450 shots), animation on Moon Animator 2, and retakes buffer.',
     done: false,
     isCurrent: true,
   },
   {
-    date: 'January 2027 - April 2027',
-    label: 'Post-Production',
+    date: 'February 2027 - June 2027',
+    label: 'Post-Production & Marketing',
     detail:
-      'Visual effects, lighting, rendering, editing, sound design, music integration, color grading, quality assurance, and mastering.',
+      'Tech-Noir lighting, Ghost Lap VFX, sound design (V8 engine, voices), original score by Palo, mixing, color grading, QA, and RFI promotional campaign.',
     done: false,
   },
   {
-    date: 'April 10, 2027',
-    label: 'Release',
-    detail: 'Final release of The Widowmaker.',
+    date: 'June 5, 2027',
+    label: 'Release (Part 1)',
+    detail: 'Official release of The Widowmaker (Part 1) on the Initiative Studios channel.',
     done: false,
   },
-]
+];
 
 export const PRODUCTION_PROGRESS = [
   { marker: '✓', label: 'Development & Writing', status: 'Complete', state: 'complete' as const },
