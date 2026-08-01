@@ -152,7 +152,7 @@ export const LORE_ENTRIES = [
     sublabel: 'The Scene',
     color: 'muted' as const,
     description:
-      'A high-speed test circuit carved into the mountains outside Fukuoka. Restricted. Classified. This is where Kazuo died. This is where Aiko will finish it.',
+      'A classified test circuit carved into the Fukuoka mountains. Kazuo died here. Aiko finishes it.',
   },
   {
     id: 'ghostlap',
