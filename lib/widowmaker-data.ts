@@ -128,7 +128,7 @@ export const LORE_ENTRIES = [
     sublabel: 'The AI',
     color: 'red' as const,
     description:
-      'An adaptive artificial intelligence embedded in the VX-T. It does not just assist the driver, it reads them. Heart rate. Micro-corrections. Reaction patterns. Every lap, SHURA builds a profile. When that profile reaches 100% compatibility, something happens.',
+      'Embedded inside the VX-T, SHURA tracks the driver’s heart rate, reaction speed, and micro-corrections. Every lap refines the profile. At 100% compatibility, control is taken.',
   },
   {
     id: 'gd808',
