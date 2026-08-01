@@ -13,11 +13,11 @@ export const PROJECT = {
   status: 'In Production',
   productionStart: 'July 2025',
   estimatedRuntime: '~2 hours',
-  estimatedTotalProductionTime: 'July 2025 - April 2027',
+  estimatedTotalProductionTime: 'July 2025 - June 2027',
   currentProductionLength: 'Production phase active',
   sceneHeadings: '~75 formatted scene headings',
   majorScenes: '~31 major narrative scenes',
-  estimatedShots: '~250 shots (range: 230–280)',
+  estimatedShots: '~900 shots',
   software: 'Roblox Studio & Blender',
   copyright: '© 2026 ExauLuc Studio. All rights reserved.',
 }
@@ -241,13 +241,13 @@ export const PRODUCTION_PROGRESS = [
 // ── Production Stats ──────────────────────────────────────────────────────────
 export const STATS = [
   { label: 'Project Greenlit', value: 'July 2025' },
-  { label: 'Estimated Runtime', value: '~2 hours' },
+  { label: 'Estimated Runtime', value: '~1h35' },
   { label: 'Production Window', value: 'May-Dec 2026' },
   { label: 'Production Stage', value: 'Production' },
-  { label: 'Release Date', value: 'Apr 10, 2027' },
+  { label: 'Release Date', value: 'June 5th, 2027' },
   { label: 'Scene Headings', value: '~75' },
   { label: 'Major Scenes', value: '~31' },
-  { label: 'Estimated Shots', value: '~250' },
+  { label: 'Estimated Shots', value: '~900' },
 ]
 
 // ── Credits / Team ────────────────────────────────────────────────────────────
