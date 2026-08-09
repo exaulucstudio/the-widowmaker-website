@@ -341,7 +341,7 @@ export const VOICE_CAST = [
   { character: 'Kazuo Hoshino', actor: 'Owen Paul', status: 'Cast' as const },
   { character: 'Takeshi Yamada (Lawyer)', actor: 'PieterB', status: 'Cast' as const },
   { character: 'The Mother', actor: 'ToasttheWolfie', status: 'Cast' as const },
-  { character: 'SHURA (AI)', actor: 'ElevenLabs (AI Voice)', status: 'Cast' as const },
+  { character: 'SHURA (AI)', actor: 'Geneva Lessard', status: 'Cast' as const },
   { character: 'The Emissary', actor: 'Modeus117', status: 'Cast' as const },
   { character: 'TV Anchor / Additional Voices', actor: 'Open', status: 'Open' as const },
 ]
